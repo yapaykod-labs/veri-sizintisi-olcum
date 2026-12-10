@@ -643,161 +643,161 @@
   "deney": "5_grup",
   "tohum": 0,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.875,
-  "durust_cv": 0.544,
-  "gercek": 0.5444
+  "sizintili_cv": 0.872,
+  "durust_cv": 0.514,
+  "gercek": 0.5212
  },
  {
   "deney": "5_grup",
   "tohum": 1,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.875,
-  "durust_cv": 0.541,
-  "gercek": 0.5298
+  "sizintili_cv": 0.866,
+  "durust_cv": 0.596,
+  "gercek": 0.5962
  },
  {
   "deney": "5_grup",
   "tohum": 2,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.885,
-  "durust_cv": 0.687,
-  "gercek": 0.6244
+  "sizintili_cv": 0.869,
+  "durust_cv": 0.524,
+  "gercek": 0.5898
  },
  {
   "deney": "5_grup",
   "tohum": 3,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.875,
-  "durust_cv": 0.633,
-  "gercek": 0.6396
+  "sizintili_cv": 0.85,
+  "durust_cv": 0.556,
+  "gercek": 0.5054
  },
  {
   "deney": "5_grup",
   "tohum": 4,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.875,
-  "durust_cv": 0.566,
-  "gercek": 0.5886
+  "sizintili_cv": 0.886,
+  "durust_cv": 0.585,
+  "gercek": 0.5936
  },
  {
   "deney": "5_grup",
   "tohum": 5,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.875,
-  "durust_cv": 0.522,
-  "gercek": 0.5566
+  "sizintili_cv": 0.866,
+  "durust_cv": 0.55,
+  "gercek": 0.576
  },
  {
   "deney": "5_grup",
   "tohum": 6,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.9,
-  "durust_cv": 0.653,
-  "gercek": 0.6162
+  "sizintili_cv": 0.881,
+  "durust_cv": 0.573,
+  "gercek": 0.6166
  },
  {
   "deney": "5_grup",
   "tohum": 7,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.889,
-  "durust_cv": 0.616,
-  "gercek": 0.5638
+  "sizintili_cv": 0.868,
+  "durust_cv": 0.52,
+  "gercek": 0.568
  },
  {
   "deney": "5_grup",
   "tohum": 8,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.867,
-  "durust_cv": 0.555,
-  "gercek": 0.6218
+  "sizintili_cv": 0.879,
+  "durust_cv": 0.627,
+  "gercek": 0.599
  },
  {
   "deney": "5_grup",
   "tohum": 9,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.902,
-  "durust_cv": 0.663,
-  "gercek": 0.5766
+  "sizintili_cv": 0.91,
+  "durust_cv": 0.67,
+  "gercek": 0.5934
  },
  {
   "deney": "5_grup",
   "tohum": 10,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.88,
-  "durust_cv": 0.596,
-  "gercek": 0.5706
+  "sizintili_cv": 0.888,
+  "durust_cv": 0.663,
+  "gercek": 0.576
  },
  {
   "deney": "5_grup",
   "tohum": 11,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.871,
-  "durust_cv": 0.634,
-  "gercek": 0.6092
+  "sizintili_cv": 0.862,
+  "durust_cv": 0.589,
+  "gercek": 0.6142
  },
  {
   "deney": "5_grup",
   "tohum": 12,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.878,
-  "durust_cv": 0.602,
-  "gercek": 0.5752
+  "sizintili_cv": 0.909,
+  "durust_cv": 0.673,
+  "gercek": 0.5714
  },
  {
   "deney": "5_grup",
   "tohum": 13,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.869,
-  "durust_cv": 0.6,
-  "gercek": 0.5848
+  "sizintili_cv": 0.867,
+  "durust_cv": 0.632,
+  "gercek": 0.6004
  },
  {
   "deney": "5_grup",
   "tohum": 14,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.859,
-  "durust_cv": 0.613,
-  "gercek": 0.6516
+  "sizintili_cv": 0.876,
+  "durust_cv": 0.617,
+  "gercek": 0.63
  },
  {
   "deney": "5_grup",
   "tohum": 15,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.86,
-  "durust_cv": 0.618,
-  "gercek": 0.5836
+  "sizintili_cv": 0.867,
+  "durust_cv": 0.588,
+  "gercek": 0.5832
  },
  {
   "deney": "5_grup",
   "tohum": 16,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.869,
-  "durust_cv": 0.524,
-  "gercek": 0.5524
+  "sizintili_cv": 0.894,
+  "durust_cv": 0.556,
+  "gercek": 0.6152
  },
  {
   "deney": "5_grup",
   "tohum": 17,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.883,
-  "durust_cv": 0.594,
-  "gercek": 0.6142
+  "sizintili_cv": 0.898,
+  "durust_cv": 0.633,
+  "gercek": 0.585
  },
  {
   "deney": "5_grup",
   "tohum": 18,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.901,
-  "durust_cv": 0.597,
-  "gercek": 0.6506
+  "sizintili_cv": 0.884,
+  "durust_cv": 0.628,
+  "gercek": 0.6312
  },
  {
   "deney": "5_grup",
   "tohum": 19,
   "metrik": "doğruluk",
-  "sizintili_cv": 0.886,
-  "durust_cv": 0.542,
-  "gercek": 0.5446
+  "sizintili_cv": 0.882,
+  "durust_cv": 0.59,
+  "gercek": 0.6162
  },
  {
   "deney": "6_zaman",

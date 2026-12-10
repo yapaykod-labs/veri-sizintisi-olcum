@@ -24,7 +24,7 @@ print("Permütasyon önemi (AUC düşüşü):")
 for i in np.argsort(-onem.importances_mean):
     print(f"  {SUTUNLAR[i]:15s} {onem.importances_mean[i]:.3f}")
 
-print("\nTek başına sütunun AUC'si:")
+print("\nTek başına sütunun ham sıralama AUC'si (iki yönden büyüğü):")
 for i, ad in enumerate(SUTUNLAR):
     auc = roc_auc_score(y_dog, X_dog[:, i])
     print(f"  {ad:15s} {max(auc, 1 - auc):.3f}")

@@ -1,2 +1,2 @@
-Doğrulama katları AUC: 0.662 (± 0.035)
+Doğrulama katları AUC: 0.662 (± 0.035)  [müşteri-ay satırları üzerinde]
 Son test AUC         : 0.696

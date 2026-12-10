@@ -1,2 +1,2 @@
 Hedef sızıntısı (anket sütunu içeride): skor=0.968 karışık ort.=0.495 p=0.032
-Grup sızıntısı (rastgele KFold)        : skor=0.876 karışık ort.=0.499 p=0.032
+Grup sızıntısı (rastgele KFold)        : skor=0.866 karışık ort.=0.505 p=0.032

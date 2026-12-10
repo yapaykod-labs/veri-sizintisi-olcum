@@ -95,6 +95,9 @@ def d3_ozellik_secimi(seed, p=1000, n_dev=100, n_test=1000):
 
 # 4) Azınlık sınıfını çoğaltmak bölmeden önce --------------------------------
 def cogalt(X, y, rng):
+    """Yalnızca 0/1 etiketli, 1'in azınlık olduğu veri için: 1'leri rastgele kopyalar."""
+    if set(np.unique(y)) != {0, 1} or (y == 1).sum() >= (y == 0).sum():
+        raise ValueError("cogalt: iki sınıflı ve 1'in azınlık olduğu etiket bekleniyor")
     az = np.flatnonzero(y == 1)
     cok = np.flatnonzero(y == 0)
     ek = rng.choice(az, size=len(cok) - len(az), replace=True)
@@ -130,7 +133,8 @@ def d4_cogaltma(seed, n_dev=1000, n_test=5000):
 # 5) Aynı müşterinin satırları iki tarafa dağılınca -------------------------
 def musteri_verisi(seed, n_musteri, satir=5, kayma=0):
     rng = np.random.default_rng(seed + kayma)
-    w = np.random.default_rng(seed).normal(size=10)  # gerçek ilişki sabit
+    # gerçek ilişki her iki kümede aynı, ama müşterilerden ayrı bir rastgele akıştan
+    w = np.random.default_rng(seed + 100_000).normal(size=10)
     c = rng.normal(size=(n_musteri, 10))
     etiket = (c @ w + rng.normal(scale=6.0, size=n_musteri) > 0).astype(int)
     X = np.repeat(c, satir, axis=0) + rng.normal(scale=0.3,

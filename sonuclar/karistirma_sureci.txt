@@ -1,0 +1,2 @@
+sızıntılı süreç: karıştırılmış etiketlerle ortalama 0.89 (en düşük 0.86, en yüksek 0.92)
+dürüst süreç   : karıştırılmış etiketlerle ortalama 0.49 (en düşük 0.43, en yüksek 0.55)

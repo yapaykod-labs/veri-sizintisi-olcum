@@ -8,7 +8,7 @@ Permütasyon önemi (AUC düşüşü):
   paket           0.000
   geciken_odeme   -0.000
 
-Tek başına sütunun AUC'si:
+Tek başına sütunun ham sıralama AUC'si (iki yönden büyüğü):
   abonelik_ay     0.605
   aylik_saat      0.585
   destek_talebi   0.581

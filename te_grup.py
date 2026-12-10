@@ -16,7 +16,7 @@ def veri(n_mus, tohum):
     z = rng.normal(size=n_mus)                          # müşteri eğilimi
     etiket = (z + rng.normal(scale=1.5, size=n_mus) > 0.8).astype(int)[mus]
     x = z[mus] + rng.normal(scale=1.0, size=len(mus))   # zayıf ama gerçek özellik
-    kod = rng.integers(0, n_mus // 2, n_mus)[mus]       # hedefle ilgisiz, yüksek kardinaliteli
+    kod = rng.integers(0, 400, n_mus)[mus]              # hedefle ilgisiz, 400 kategori, iki kümede aynı evren
     return np.column_stack([kod, x]), etiket, mus
 
 def model(ic_cv):

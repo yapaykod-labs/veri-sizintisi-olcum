@@ -36,7 +36,7 @@
   "durust_cv_std": 0.049,
   "gercek_std": 0.014,
   "sisme": 0.311,
-  "sure_sn": 1.0
+  "sure_sn": 1.1
  },
  {
   "deney": "4_cogaltma",
@@ -49,20 +49,20 @@
   "durust_cv_std": 0.179,
   "gercek_std": 0.151,
   "sisme": 0.621,
-  "sure_sn": 66.5
+  "sure_sn": 57.5
  },
  {
   "deney": "5_grup",
   "ad": "Aynı müşterinin satırları iki tarafta",
   "metrik": "doğruluk",
   "sizintili_cv": 0.879,
-  "durust_cv": 0.595,
-  "gercek": 0.59,
-  "sizintili_cv_std": 0.012,
-  "durust_cv_std": 0.046,
-  "gercek_std": 0.036,
-  "sisme": 0.289,
-  "sure_sn": 67.0
+  "durust_cv": 0.594,
+  "gercek": 0.589,
+  "sizintili_cv_std": 0.015,
+  "durust_cv_std": 0.047,
+  "gercek_std": 0.031,
+  "sisme": 0.29,
+  "sure_sn": 53.8
  },
  {
   "deney": "6_zaman",
@@ -75,7 +75,7 @@
   "durust_cv_std": 0.101,
   "gercek_std": 0.229,
   "sisme": 0.332,
-  "sure_sn": 65.3
+  "sure_sn": 52.6
  },
  {
   "deney": "7_hedef",
@@ -88,7 +88,7 @@
   "durust_cv_std": 0.009,
   "gercek_std": 0.007,
   "sisme": 0.253,
-  "sure_sn": 74.0,
+  "sure_sn": 60.9,
   "ek": 0.7
  },
  {
@@ -102,7 +102,7 @@
   "durust_cv_std": 0.082,
   "gercek_std": 0.086,
   "sisme": 0.114,
-  "sure_sn": 1.6,
+  "sure_sn": 1.3,
   "ek": 0.654
  },
  {
@@ -116,6 +116,6 @@
   "durust_cv_std": 0.051,
   "gercek_std": 0.046,
   "sisme": 0.06,
-  "sure_sn": 53.0
+  "sure_sn": 43.1
  }
 ]

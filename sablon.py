@@ -1,6 +1,6 @@
 import numpy as np
 import pandas as pd
-from sklearn import set_config
+from sklearn import config_context
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
@@ -9,9 +9,6 @@ from sklearn.model_selection import (GroupKFold, GroupShuffleSplit,
                                      StratifiedGroupKFold, cross_validate)
 from sklearn.pipeline import Pipeline, make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler, TargetEncoder
-
-# groups bilgisinin TargetEncoder'ın iç bölücüsüne kadar iletilmesi için
-set_config(enable_metadata_routing=True)
 
 
 def ornek_veri(n_musteri=800, tohum=0):
@@ -39,7 +36,8 @@ bolucu = GroupShuffleSplit(n_splits=1, test_size=0.2, random_state=0)
 egt_idx, test_idx = next(bolucu.split(X, y, groups=gruplar))
 X_egt, y_egt, g_egt = X.iloc[egt_idx], y.iloc[egt_idx], gruplar.iloc[egt_idx]
 X_test, y_test = X.iloc[test_idx], y.iloc[test_idx]
-assert not set(g_egt) & set(gruplar.iloc[test_idx]), "müşteri sızıntısı"
+if set(g_egt) & set(gruplar.iloc[test_idx]):
+    raise ValueError("aynı müşteri hem eğitimde hem testte")
 
 # 2) Veriden bir şey öğrenen her adım Pipeline'ın içinde
 on_isleme = ColumnTransformer([
@@ -52,13 +50,16 @@ on_isleme = ColumnTransformer([
 model = Pipeline([("on_isleme", on_isleme),
                   ("siniflandirici", LogisticRegression(max_iter=1000))])
 
-# 3) Model seçimi: aynı müşteri iki kata bölünmesin
+# 3) Model seçimi: aynı müşteri iki kata bölünmesin. groups bilgisinin
+#    TargetEncoder'ın iç bölücüsüne kadar iletilmesi için metadata routing
+#    yalnızca bu blokta açık.
 cv = StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=0)
-sonuc = cross_validate(model, X_egt, y_egt, cv=cv, scoring="roc_auc",
-                       params={"groups": g_egt})
+with config_context(enable_metadata_routing=True):
+    sonuc = cross_validate(model, X_egt, y_egt, cv=cv, scoring="roc_auc",
+                           params={"groups": g_egt})
+    model.fit(X_egt, y_egt, groups=g_egt)
 print(f"Doğrulama katları AUC: {sonuc['test_score'].mean():.3f} "
-      f"(± {sonuc['test_score'].std():.3f})")
+      f"(± {sonuc['test_score'].std():.3f})  [müşteri-ay satırları üzerinde]")
 
 # 4) Son test setine yalnızca bir kez bak
-model.fit(X_egt, y_egt, groups=g_egt)
 print(f"Son test AUC         : {roc_auc_score(y_test, model.predict_proba(X_test)[:, 1]):.3f}")
