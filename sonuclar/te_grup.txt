@@ -1,0 +1,2 @@
+iç çapraz uydurma=satir  grup-CV AUC=0.582  yeni müşteri test AUC=0.646
+iç çapraz uydurma=grup   grup-CV AUC=0.681  yeni müşteri test AUC=0.685

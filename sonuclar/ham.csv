@@ -1,0 +1,181 @@
+deney,tohum,metrik,sizintili_cv,durust_cv,gercek,ek
+1_olcekleme,0,doğruluk,0.75,0.75,0.729,
+1_olcekleme,1,doğruluk,0.6033,0.5933,0.6335,
+1_olcekleme,2,doğruluk,0.8,0.7933,0.766,
+1_olcekleme,3,doğruluk,0.71,0.6967,0.73,
+1_olcekleme,4,doğruluk,0.76,0.7567,0.7875,
+1_olcekleme,5,doğruluk,0.86,0.86,0.8815,
+1_olcekleme,6,doğruluk,0.7233,0.7367,0.756,
+1_olcekleme,7,doğruluk,0.72,0.7133,0.682,
+1_olcekleme,8,doğruluk,0.7933,0.8033,0.745,
+1_olcekleme,9,doğruluk,0.6733,0.6667,0.6785,
+1_olcekleme,10,doğruluk,0.8033,0.7967,0.7625,
+1_olcekleme,11,doğruluk,0.6267,0.6233,0.668,
+1_olcekleme,12,doğruluk,0.6933,0.6867,0.683,
+1_olcekleme,13,doğruluk,0.6667,0.6733,0.6735,
+1_olcekleme,14,doğruluk,0.6833,0.6767,0.7105,
+1_olcekleme,15,doğruluk,0.7733,0.7733,0.7405,
+1_olcekleme,16,doğruluk,0.7733,0.7933,0.824,
+1_olcekleme,17,doğruluk,0.6667,0.6733,0.704,
+1_olcekleme,18,doğruluk,0.8333,0.8267,0.842,
+1_olcekleme,19,doğruluk,0.7467,0.7433,0.7605,
+2_doldurma,0,doğruluk,0.7067,0.7167,0.705,
+2_doldurma,1,doğruluk,0.6533,0.6467,0.6265,
+2_doldurma,2,doğruluk,0.7933,0.7933,0.765,
+2_doldurma,3,doğruluk,0.66,0.66,0.6215,
+2_doldurma,4,doğruluk,0.74,0.7367,0.744,
+2_doldurma,5,doğruluk,0.7867,0.7833,0.807,
+2_doldurma,6,doğruluk,0.6667,0.6667,0.6985,
+2_doldurma,7,doğruluk,0.6933,0.7,0.694,
+2_doldurma,8,doğruluk,0.74,0.7367,0.6965,
+2_doldurma,9,doğruluk,0.6567,0.65,0.6435,
+2_doldurma,10,doğruluk,0.7267,0.7167,0.714,
+2_doldurma,11,doğruluk,0.5533,0.5467,0.555,
+2_doldurma,12,doğruluk,0.63,0.63,0.659,
+2_doldurma,13,doğruluk,0.5433,0.5367,0.553,
+2_doldurma,14,doğruluk,0.7,0.7067,0.668,
+2_doldurma,15,doğruluk,0.72,0.7167,0.6885,
+2_doldurma,16,doğruluk,0.7867,0.7867,0.8045,
+2_doldurma,17,doğruluk,0.5833,0.59,0.6135,
+2_doldurma,18,doğruluk,0.77,0.77,0.8105,
+2_doldurma,19,doğruluk,0.73,0.7267,0.7255,
+3_ozellik_secimi,0,doğruluk,0.81,0.52,0.489,
+3_ozellik_secimi,1,doğruluk,0.85,0.55,0.494,
+3_ozellik_secimi,2,doğruluk,0.81,0.55,0.509,
+3_ozellik_secimi,3,doğruluk,0.8,0.54,0.489,
+3_ozellik_secimi,4,doğruluk,0.8,0.41,0.508,
+3_ozellik_secimi,5,doğruluk,0.77,0.44,0.521,
+3_ozellik_secimi,6,doğruluk,0.81,0.45,0.482,
+3_ozellik_secimi,7,doğruluk,0.82,0.53,0.483,
+3_ozellik_secimi,8,doğruluk,0.82,0.47,0.505,
+3_ozellik_secimi,9,doğruluk,0.75,0.49,0.501,
+3_ozellik_secimi,10,doğruluk,0.83,0.54,0.525,
+3_ozellik_secimi,11,doğruluk,0.82,0.52,0.511,
+3_ozellik_secimi,12,doğruluk,0.84,0.51,0.474,
+3_ozellik_secimi,13,doğruluk,0.8,0.44,0.496,
+3_ozellik_secimi,14,doğruluk,0.87,0.55,0.514,
+3_ozellik_secimi,15,doğruluk,0.81,0.59,0.516,
+3_ozellik_secimi,16,doğruluk,0.85,0.46,0.501,
+3_ozellik_secimi,17,doğruluk,0.81,0.53,0.518,
+3_ozellik_secimi,18,doğruluk,0.85,0.42,0.507,
+3_ozellik_secimi,19,doğruluk,0.75,0.48,0.505,
+4_cogaltma,0,F1,0.9871,0.3797,0.3354,
+4_cogaltma,1,F1,0.9955,0.2485,0.2033,
+4_cogaltma,2,F1,0.9994,0.3707,0.3765,
+4_cogaltma,3,F1,0.9905,0.1245,0.2465,
+4_cogaltma,4,F1,0.9945,0.4308,0.487,
+4_cogaltma,5,F1,0.9889,0.1051,0.1914,
+4_cogaltma,6,F1,0.9922,0.092,0.1724,
+4_cogaltma,7,F1,0.9944,0.3155,0.3354,
+4_cogaltma,8,F1,0.9978,0.7497,0.7347,
+4_cogaltma,9,F1,0.9916,0.2476,0.3041,
+4_cogaltma,10,F1,0.9944,0.0508,0.1688,
+4_cogaltma,11,F1,0.9983,0.5804,0.5406,
+4_cogaltma,12,F1,0.9882,0.269,0.4205,
+4_cogaltma,13,F1,0.9961,0.3819,0.3838,
+4_cogaltma,14,F1,0.991,0.5313,0.5484,
+4_cogaltma,15,F1,0.9876,0.2259,0.2234,
+4_cogaltma,16,F1,0.9852,0.3391,0.3504,
+4_cogaltma,17,F1,0.9922,0.2596,0.309,
+4_cogaltma,18,F1,0.9871,0.6026,0.5812,
+4_cogaltma,19,F1,0.9893,0.4448,0.4988,
+5_grup,0,doğruluk,0.875,0.544,0.5444,
+5_grup,1,doğruluk,0.875,0.541,0.5298,
+5_grup,2,doğruluk,0.885,0.687,0.6244,
+5_grup,3,doğruluk,0.875,0.633,0.6396,
+5_grup,4,doğruluk,0.875,0.566,0.5886,
+5_grup,5,doğruluk,0.875,0.522,0.5566,
+5_grup,6,doğruluk,0.9,0.653,0.6162,
+5_grup,7,doğruluk,0.889,0.616,0.5638,
+5_grup,8,doğruluk,0.867,0.555,0.6218,
+5_grup,9,doğruluk,0.902,0.663,0.5766,
+5_grup,10,doğruluk,0.88,0.596,0.5706,
+5_grup,11,doğruluk,0.871,0.634,0.6092,
+5_grup,12,doğruluk,0.878,0.602,0.5752,
+5_grup,13,doğruluk,0.869,0.6,0.5848,
+5_grup,14,doğruluk,0.859,0.613,0.6516,
+5_grup,15,doğruluk,0.86,0.618,0.5836,
+5_grup,16,doğruluk,0.869,0.524,0.5524,
+5_grup,17,doğruluk,0.883,0.594,0.6142,
+5_grup,18,doğruluk,0.901,0.597,0.6506,
+5_grup,19,doğruluk,0.886,0.542,0.5446,
+6_zaman,0,doğruluk,0.9607,0.8112,0.45,
+6_zaman,1,doğruluk,0.984,0.7056,0.348,
+6_zaman,2,doğruluk,0.9647,0.7336,1.0,
+6_zaman,3,doğruluk,0.9667,0.8296,0.676,
+6_zaman,4,doğruluk,0.9653,0.6496,0.764,
+6_zaman,5,doğruluk,0.9527,0.6984,0.83,
+6_zaman,6,doğruluk,0.9633,0.6128,0.97,
+6_zaman,7,doğruluk,0.9767,0.6752,0.56,
+6_zaman,8,doğruluk,0.9507,0.7352,0.474,
+6_zaman,9,doğruluk,0.9327,0.5408,0.792,
+6_zaman,10,doğruluk,0.994,0.9256,0.758,
+6_zaman,11,doğruluk,0.9527,0.7376,0.694,
+6_zaman,12,doğruluk,0.9313,0.5392,0.596,
+6_zaman,13,doğruluk,0.978,0.6592,0.642,
+6_zaman,14,doğruluk,0.9693,0.8056,0.716,
+6_zaman,15,doğruluk,0.942,0.5416,0.948,
+6_zaman,16,doğruluk,0.9333,0.644,0.112,
+6_zaman,17,doğruluk,0.974,0.7976,0.35,
+6_zaman,18,doğruluk,0.9667,0.6192,0.558,
+6_zaman,19,doğruluk,0.9473,0.7088,0.328,
+7_hedef,0,ROC AUC,0.9687,0.7119,0.7135,0.707
+7_hedef,1,ROC AUC,0.9683,0.7121,0.7064,0.696
+7_hedef,2,ROC AUC,0.9599,0.7158,0.7226,0.7157
+7_hedef,3,ROC AUC,0.9698,0.7154,0.7286,0.6999
+7_hedef,4,ROC AUC,0.9623,0.7182,0.7051,0.6917
+7_hedef,5,ROC AUC,0.9632,0.7176,0.7159,0.7076
+7_hedef,6,ROC AUC,0.966,0.7263,0.7016,0.6838
+7_hedef,7,ROC AUC,0.9672,0.728,0.7132,0.7029
+7_hedef,8,ROC AUC,0.9709,0.7244,0.7084,0.695
+7_hedef,9,ROC AUC,0.9639,0.704,0.7013,0.688
+7_hedef,10,ROC AUC,0.9607,0.7165,0.7179,0.7043
+7_hedef,11,ROC AUC,0.9734,0.7044,0.7136,0.7099
+7_hedef,12,ROC AUC,0.9694,0.7296,0.7068,0.6956
+7_hedef,13,ROC AUC,0.9624,0.7078,0.7117,0.6883
+7_hedef,14,ROC AUC,0.9627,0.7231,0.7117,0.7001
+7_hedef,15,ROC AUC,0.9681,0.7122,0.7186,0.7129
+7_hedef,16,ROC AUC,0.9659,0.7049,0.7171,0.6923
+7_hedef,17,ROC AUC,0.9664,0.7054,0.7128,0.6972
+7_hedef,18,ROC AUC,0.9695,0.7279,0.7088,0.6909
+7_hedef,19,ROC AUC,0.9628,0.6972,0.7186,0.7133
+8_target_encoding,0,ROC AUC,0.8282,0.6219,0.6318,0.5341
+8_target_encoding,1,ROC AUC,0.8872,0.7919,0.8012,0.6839
+8_target_encoding,2,ROC AUC,0.878,0.7715,0.7831,0.6578
+8_target_encoding,3,ROC AUC,0.902,0.8224,0.8036,0.6835
+8_target_encoding,4,ROC AUC,0.7917,0.5319,0.4934,0.5
+8_target_encoding,5,ROC AUC,0.8729,0.7718,0.7941,0.6669
+8_target_encoding,6,ROC AUC,0.8781,0.779,0.7753,0.6471
+8_target_encoding,7,ROC AUC,0.8708,0.7549,0.7737,0.6496
+8_target_encoding,8,ROC AUC,0.8456,0.6966,0.71,0.5947
+8_target_encoding,9,ROC AUC,0.8713,0.7348,0.7284,0.6071
+8_target_encoding,10,ROC AUC,0.9095,0.847,0.8313,0.7302
+8_target_encoding,11,ROC AUC,0.8333,0.6812,0.6778,0.5603
+8_target_encoding,12,ROC AUC,0.9057,0.8188,0.8346,0.7112
+8_target_encoding,13,ROC AUC,0.8965,0.819,0.8133,0.7043
+8_target_encoding,14,ROC AUC,0.8937,0.8006,0.8064,0.6846
+8_target_encoding,15,ROC AUC,0.8316,0.6736,0.6719,0.5741
+8_target_encoding,16,ROC AUC,0.8786,0.7735,0.7707,0.6519
+8_target_encoding,17,ROC AUC,0.8874,0.7973,0.7874,0.6812
+8_target_encoding,18,ROC AUC,0.9184,0.862,0.8659,0.7782
+8_target_encoding,19,ROC AUC,0.9184,0.8681,0.8604,0.7734
+9_hiperparametre,0,doğruluk,0.5083,0.5167,0.4983,
+9_hiperparametre,1,doğruluk,0.5667,0.575,0.5007,
+9_hiperparametre,2,doğruluk,0.6,0.5667,0.5863,
+9_hiperparametre,3,doğruluk,0.6,0.5333,0.5857,
+9_hiperparametre,4,doğruluk,0.5833,0.575,0.5023,
+9_hiperparametre,5,doğruluk,0.6,0.6417,0.586,
+9_hiperparametre,6,doğruluk,0.6167,0.5667,0.5703,
+9_hiperparametre,7,doğruluk,0.6167,0.6333,0.5077,
+9_hiperparametre,8,doğruluk,0.5667,0.5583,0.5043,
+9_hiperparametre,9,doğruluk,0.625,0.6417,0.5637,
+9_hiperparametre,10,doğruluk,0.6333,0.5833,0.5503,
+9_hiperparametre,11,doğruluk,0.5583,0.5167,0.5213,
+9_hiperparametre,12,doğruluk,0.6833,0.6833,0.6467,
+9_hiperparametre,13,doğruluk,0.7167,0.6083,0.6443,
+9_hiperparametre,14,doğruluk,0.6583,0.6333,0.5953,
+9_hiperparametre,15,doğruluk,0.575,0.575,0.5613,
+9_hiperparametre,16,doğruluk,0.5833,0.55,0.5903,
+9_hiperparametre,17,doğruluk,0.75,0.6667,0.6127,
+9_hiperparametre,18,doğruluk,0.7667,0.6667,0.5823,
+9_hiperparametre,19,doğruluk,0.7083,0.6583,0.604,

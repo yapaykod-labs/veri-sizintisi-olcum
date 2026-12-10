@@ -1,0 +1,10 @@
+Ölçekleme bölmeden önce                          doğruluk  sızıntılı=0.733 dürüst=0.732 gerçek=0.738 şişme=-0.005  (1.3 sn)
+Eksik değer doldurma bölmeden önce               doğruluk  sızıntılı=0.692 dürüst=0.691 gerçek=0.690 şişme=+0.002  (0.9 sn)
+Özellik seçimi bölmeden önce (p=1000, n=100)     doğruluk  sızıntılı=0.814 dürüst=0.500 gerçek=0.502 şişme=+0.311  (1.0 sn)
+Azınlık sınıfını bölmeden önce çoğaltmak         F1        sızıntılı=0.992 dürüst=0.337 gerçek=0.371 şişme=+0.621  (66.5 sn)
+Aynı müşterinin satırları iki tarafta            doğruluk  sızıntılı=0.879 dürüst=0.595 gerçek=0.590 şişme=+0.289  (67.0 sn)
+Zaman sırasını karıştırmak                       doğruluk  sızıntılı=0.960 dürüst=0.699 gerçek=0.628 şişme=+0.332  (65.3 sn)
+Sonuçtan sonra oluşan sütun                      ROC AUC   sızıntılı=0.966 dürüst=0.715 gerçek=0.713 şişme=+0.253 ek=0.700  (74.0 sn)
+Target encoding bölmeden önce                    ROC AUC   sızıntılı=0.875 dürüst=0.761 gerçek=0.761 şişme=+0.114 ek=0.654  (1.6 sn)
+best_score_ değerini raporlamak                  doğruluk  sızıntılı=0.626 dürüst=0.598 gerçek=0.566 şişme=+0.060  (53.0 sn)
+scikit-learn 1.10.0, numpy 2.5.5

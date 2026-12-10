@@ -1,0 +1,2 @@
+Dışarıda seçim : skor=0.85  karışık ort.=0.52  p=0.010
+Pipeline içinde: skor=0.54  karışık ort.=0.52  p=0.396

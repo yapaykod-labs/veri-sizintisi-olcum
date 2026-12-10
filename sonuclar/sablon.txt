@@ -1,0 +1,2 @@
+Doğrulama katları AUC: 0.662 (± 0.035)
+Son test AUC         : 0.696

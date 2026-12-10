@@ -1,0 +1,17 @@
+Doğrulama ROC AUC: 0.974
+
+Permütasyon önemi (AUC düşüşü):
+  iptal_anketi    0.366
+  aylik_saat      0.009
+  abonelik_ay     0.006
+  destek_talebi   0.001
+  paket           0.000
+  geciken_odeme   -0.000
+
+Tek başına sütunun AUC'si:
+  abonelik_ay     0.605
+  aylik_saat      0.585
+  destek_talebi   0.581
+  geciken_odeme   0.562
+  paket           0.586
+  iptal_anketi    0.958
