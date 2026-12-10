@@ -1,7 +1,7 @@
 # Veri sızıntısı ölçümü (scikit-learn)
 
 Makine öğrenmesinde dokuz farklı veri sızıntısını (data leakage) aynı ölçüm düzeneğinde, her birini 20 farklı rastgele veri setiyle ölçtük: hatalı kurgunun çapraz doğrulama skoru, aynı verinin doğru kurguyla (Pipeline / doğru bölücü) skoru ve modelin hiç görmediği ayrı bir test setindeki gerçek skoru yan yana. Ayrıca özellik seçimi sızıntısının sütun sayısıyla nasıl büyüdüğünü, `TargetEncoder`'ın `fit_transform` ile `fit().transform` farkını ve etiket karıştırma testinin neyi yakalayıp neyi yakalamadığını denedik. Ölçümlerin anlatımı ve yorumları YapayKod'daki makalede:
-Makale: MAKALE_URL
+Makale: https://yapaykod.com/t/81
 
 **Bütün veri sentetiktir.** Her deney kendi veri üreticisiyle, sabit tohumlarla üretilir; gerçek bir şirkete, müşteriye ya da kişiye ait veri yoktur. Abonelik/müşteri kaybı senaryosu ve sütun adları (`iptal_anketi`, `il_kodu` gibi) kurgudur.
 
